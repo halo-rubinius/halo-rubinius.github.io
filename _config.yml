@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Libin/Libin's academic pages"
+title                    : "Libin"
 title_separator          : "-"
 name                     : &name "Libin"
 description              : &description "Libin's academic pages"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -25,12 +25,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Libin"
-  pronouns         : "he/his" # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Wuhan, Hubei, China"
+  pronouns         : # example: "she/her"  
+  bio              : "A young researcher"
+  location         : "Wuhan City, Hubei Province, China"
   employer         : "Wuhan College"
-  uri              : # URL
-  email            : "rubinius@outlook.com" 
+  uri              : "https://halo-rubinius.github.io" # URL
+  email            : "rubinius@outlook.com"
 
   # Academic websites
   academia         : # URL
